@@ -14,7 +14,7 @@ export default function Login() {
       localStorage.setItem('token', res.data.token);
       localStorage.setItem('rol', res.data.usuario.rol);
       nav('/perfil');
-    } catch (err) {
+    } catch {
       alert('Login fallido');
     }
   };
