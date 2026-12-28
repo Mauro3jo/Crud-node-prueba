@@ -14,7 +14,7 @@ export default function Register() {
       await api.post('/auth/register', { nombre, email, password });
       alert('Registrado correctamente');
       nav('/');
-    } catch (err) {
+    } catch {
       alert('Error al registrarse');
     }
   };
